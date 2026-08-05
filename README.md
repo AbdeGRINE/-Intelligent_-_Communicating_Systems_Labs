@@ -86,10 +86,3 @@ Contributions, improvements, and corrections are welcome. Please open an issue t
 ## License
 
 Specify your preferred license here (e.g., MIT, GPL). If you want, I can add a license file and populate this section.
-
----
-
-If you'd like, I can also:
-- Add per‑lab README entries,
-- Create a minimal `requirements.txt` for Raspberry Pi labs,
-- Or open a PR to add this README and any additional files — tell me which option you prefer.
