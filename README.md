@@ -83,6 +83,3 @@ Contributions, improvements, and corrections are welcome. Please open an issue t
 
 ---
 
-## License
-
-Specify your preferred license here (e.g., MIT, GPL). If you want, I can add a license file and populate this section.
